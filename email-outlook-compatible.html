@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!--[if mso]>
+    <xml>
+    <o:OfficeDocumentSettings>
+    <o:AllowPNG/>
+    <o:PixelsPerInch>96</o:PixelsPerInch>
+    </o:OfficeDocumentSettings>
+    </xml>
+    <![endif]-->
+    <title>Voxcentra - Build Your World With Us</title>
+    
+    <style>
+        /* Reset and base styles */
+        * {
+            -webkit-text-size-adjust: 100%;
+            -ms-text-size-adjust: 100%;
+        }
+        
+        body {
+            margin: 0 !important;
+            padding: 30px 0 !important;
+            font-family: Arial, sans-serif !important;
+            line-height: 1.6 !important;
+            color: #ffffff !important;
+            background-color: #0A0A0A !important;
+            width: 100% !important;
+            min-width: 100% !important;
+        }
+        
+        /* Force Outlook to respect our dark background */
+        .outlook-bg-dark {
+            background-color: #0A0A0A !important;
+        }
+        
+        .outlook-container-bg {
+            background-color: #1a1a1a !important;
+        }
+        
+        .outlook-section-bg {
+            background-color: #2a2a2a !important;
+        }
+        
+        /* Table-based layout for Outlook */
+        .email-wrapper {
+            width: 100% !important;
+            background-color: #0A0A0A !important;
+            padding: 20px 0 !important;
+        }
+        
+        .email-container {
+            width: 100% !important;
+            max-width: 600px !important;
+            margin: 20px auto !important;
+            background-color: #1a1a1a !important;
+            border: 1px solid #333333 !important;
+        }
+        
+        .header-section {
+            background-color: #0A0A0A !important;
+            text-align: center !important;
+            padding: 30px 20px !important;
+            border-bottom: 2px solid #333333 !important;
+        }
+        
+        .logo {
+            width: 90% !important;
+            max-width: 500px !important;
+            height: auto !important;
+            display: block !important;
+            margin: 0 auto !important;
+        }
+        
+        .content-section {
+            padding: 30px !important;
+            background-color: #1a1a1a !important;
+        }
+        
+        .greeting {
+            font-family: Arial, sans-serif !important;
+            font-weight: bold !important;
+            font-size: 24px !important;
+            color: #F0C6EA !important;
+            margin: 0 0 25px 0 !important;
+        }
+        
+        .intro-text {
+            font-size: 16px !important;
+            margin: 25px 0 !important;
+            color: #e0e0e0 !important;
+            line-height: 1.7 !important;
+        }
+        
+        .banner-section {
+            padding: 0 !important;
+            margin: 30px 0 !important;
+            text-align: center !important;
+        }
+        
+        .ai-banner {
+            width: 100% !important;
+            height: auto !important;
+            display: block !important;
+        }
+        
+        .guide-section {
+            background-color: #2a2a2a !important;
+            padding: 30px !important;
+            margin: 30px 0 !important;
+            border: 1px solid #444444 !important;
+        }
+        
+        .guide-title {
+            font-family: Arial, sans-serif !important;
+            font-weight: bold !important;
+            font-size: 18px !important;
+            color: #D1FFFA !important;
+            margin: 0 0 20px 0 !important;
+        }
+        
+        .guide-list {
+            list-style: none !important;
+            padding: 0 !important;
+            margin: 0 !important;
+        }
+        
+        .guide-list li {
+            padding: 8px 0 !important;
+            color: #e0e0e0 !important;
+            border-bottom: 1px solid #333333 !important;
+        }
+        
+        .guide-list li:last-child {
+            border-bottom: none !important;
+        }
+        
+        .guide-list li strong {
+            color: #F0C6EA !important;
+        }
+        
+        .cta-section {
+            text-align: center !important;
+            margin: 40px 0 !important;
+            padding: 30px !important;
+            background-color: #2a2a2a !important;
+            border: 1px solid #333333 !important;
+        }
+        
+        .cta-text {
+            font-family: Arial, sans-serif !important;
+            font-weight: bold !important;
+            font-size: 18px !important;
+            color: #F0C6EA !important;
+            margin: 0 0 20px 0 !important;
+        }
+        
+        /* VML Button for Outlook */
+        .cta-button {
+            display: inline-block !important;
+            padding: 15px 30px !important;
+            background-color: #F0C6EA !important;
+            color: #0A0A0A !important;
+            text-decoration: none !important;
+            font-family: Arial, sans-serif !important;
+            font-weight: bold !important;
+            font-size: 16px !important;
+            border-radius: 25px !important;
+            border: 2px solid #F0C6EA !important;
+            margin: 10px !important;
+        }
+        
+        .reply-section {
+            background-color: #2a2a2a !important;
+            padding: 25px !important;
+            margin: 30px 0 !important;
+            border: 2px solid #F0C6EA !important;
+        }
+        
+        .reply-title {
+            font-family: Arial, sans-serif !important;
+            font-weight: bold !important;
+            font-size: 20px !important;
+            color: #F0C6EA !important;
+            margin: 0 0 15px 0 !important;
+            text-align: center !important;
+        }
+        
+        .reply-text {
+            color: #e0e0e0 !important;
+            text-align: center !important;
+            margin: 0 0 15px 0 !important;
+        }
+        
+        .footer-section {
+            background-color: #0A0A0A !important;
+            color: white !important;
+            padding: 30px !important;
+            text-align: center !important;
+            border-top: 2px solid #333333 !important;
+        }
+        
+        .footer-logo {
+            max-width: 100px !important;
+            height: auto !important;
+            margin: 0 auto 20px auto !important;
+            display: block !important;
+        }
+        
+        .social-links {
+            margin: 20px 0 !important;
+        }
+        
+        .social-links a {
+            display: inline-block !important;
+            margin: 0 15px !important;
+            color: #F0C6EA !important;
+            text-decoration: none !important;
+            font-weight: bold !important;
+        }
+        
+        .footer-info {
+            font-size: 14px !important;
+            line-height: 1.8 !important;
+            color: #e0e0e0 !important;
+        }
+        
+        .footer-info strong {
+            color: #F0C6EA !important;
+        }
+        
+        .disclaimer {
+            font-size: 12px !important;
+            color: #999999 !important;
+            margin-top: 20px !important;
+            border-top: 1px solid #333333 !important;
+            padding-top: 15px !important;
+        }
+        
+        /* Mobile styles */
+        @media only screen and (max-width: 600px) {
+            body {
+                padding: 15px 0 !important;
+            }
+            
+            .email-wrapper {
+                padding: 10px 0 !important;
+            }
+            
+            .email-container {
+                margin: 10px auto !important;
+            }
+            
+            .content-section {
+                padding: 20px !important;
+            }
+            
+            .greeting {
+                font-size: 20px !important;
+            }
+            
+            .social-links a {
+                margin: 0 8px !important;
+                font-size: 14px !important;
+            }
+        }
+    </style>
+</head>
+<body style="margin: 0; padding: 0; background-color: #0A0A0A;" bgcolor="#0A0A0A">
+    <!--[if mso | IE]>
+    <table role="presentation" border="0" cellpadding="0" cellspacing="0" width="100%" style="background-color: #0A0A0A;" bgcolor="#0A0A0A">
+    <tr>
+    <td style="background-color: #0A0A0A;" bgcolor="#0A0A0A">
+    <![endif]-->
+    
+    <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%" style="background-color: #0A0A0A;" bgcolor="#0A0A0A" class="email-wrapper">
+        <tr>
+            <td align="center" style="background-color: #0A0A0A;" bgcolor="#0A0A0A">
+                
+                <!--[if mso | IE]>
+                <table role="presentation" border="0" cellpadding="0" cellspacing="0" width="600" style="background-color: #1a1a1a;" bgcolor="#1a1a1a">
+                <tr>
+                <td style="background-color: #1a1a1a;" bgcolor="#1a1a1a">
+                <![endif]-->
+                
+                <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%" style="max-width: 600px; background-color: #1a1a1a; border: 1px solid #333333;" bgcolor="#1a1a1a" class="email-container">
+                    
+                    <!-- Header -->
+                    <tr>
+                        <td style="background-color: #0A0A0A; padding: 30px 20px; text-align: center; border-bottom: 2px solid #333333;" bgcolor="#0A0A0A" class="header-section">
+                            <img src="cid:logotype" alt="Voxcentra" class="logo" style="width: 90%; max-width: 500px; height: auto; display: block; margin: 0 auto;">
+                        </td>
+                    </tr>
+                    
+                    <!-- Content -->
+                    <tr>
+                        <td style="background-color: #1a1a1a; padding: 30px;" bgcolor="#1a1a1a" class="content-section">
+                            
+                            <h1 style="font-family: Arial, sans-serif; font-weight: bold; font-size: 24px; color: #F0C6EA; margin: 0 0 25px 0;">Hello {{CLIENT_NAME}}!</h1>
+                            
+                            <p style="font-size: 16px; color: #e0e0e0; line-height: 1.7; margin: 0 0 25px 0;">
+                                Thank you for reaching out to Voxcentra! We're excited about the possibility of bringing your vision to life through our cutting-edge AI filmmaking and visual storytelling solutions.
+                            </p>
+                            
+                            <!-- Banner -->
+                            <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%" style="margin: 30px 0;">
+                                <tr>
+                                    <td align="center">
+                                        <img src="cid:ai_banner" alt="Voxcentra AI Visual Storytelling" style="width: 100%; height: auto; display: block;">
+                                    </td>
+                                </tr>
+                            </table>
+                            
+                            {{SERVICE_INTEREST_SECTION}}
+                            
+                            <!-- Reply Instructions -->
+                            <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%" style="background-color: #2a2a2a; margin: 30px 0; border: 2px solid #F0C6EA;" bgcolor="#2a2a2a">
+                                <tr>
+                                    <td style="padding: 25px; background-color: #2a2a2a;" bgcolor="#2a2a2a">
+                                        <h2 style="font-family: Arial, sans-serif; font-weight: bold; font-size: 20px; color: #F0C6EA; margin: 0 0 15px 0; text-align: center;">Let's Build Your World Together</h2>
+                                        <p style="color: #e0e0e0; text-align: center; margin: 0 0 15px 0;">
+                                            Simply reply to this email with details about your project so we can better understand your vision and provide you with a tailored approach.
+                                        </p>
+                                    </td>
+                                </tr>
+                            </table>
+                            
+                            <!-- Project Guide -->
+                            <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%" style="background-color: #2a2a2a; margin: 30px 0; border: 1px solid #444444;" bgcolor="#2a2a2a">
+                                <tr>
+                                    <td style="padding: 30px; background-color: #2a2a2a;" bgcolor="#2a2a2a">
+                                        <h3 style="font-family: Arial, sans-serif; font-weight: bold; font-size: 18px; color: #D1FFFA; margin: 0 0 20px 0;">Please include in your reply:</h3>
+                                        <ul style="list-style: none; padding: 0; margin: 0;">
+                                            <li style="padding: 8px 0; color: #e0e0e0; border-bottom: 1px solid #333333;"><strong style="color: #F0C6EA;">Project Description:</strong> A detailed overview of what you're looking to create</li>
+                                            <li style="padding: 8px 0; color: #e0e0e0; border-bottom: 1px solid #333333;"><strong style="color: #F0C6EA;">Visual Style:</strong> Photorealistic, stylized, animated, or specific aesthetic preferences</li>
+                                            <li style="padding: 8px 0; color: #e0e0e0; border-bottom: 1px solid #333333;"><strong style="color: #F0C6EA;">Scope & Duration:</strong> Estimated length and complexity of your project</li>
+                                            <li style="padding: 8px 0; color: #e0e0e0; border-bottom: 1px solid #333333;"><strong style="color: #F0C6EA;">Timeline:</strong> When you'd like to start and your ideal completion date</li>
+                                            <li style="padding: 8px 0; color: #e0e0e0; border-bottom: 1px solid #333333;"><strong style="color: #F0C6EA;">Budget Range:</strong> Your approximate budget or investment level</li>
+                                            <li style="padding: 8px 0; color: #e0e0e0;"><strong style="color: #F0C6EA;">Inspiration:</strong> Any reference materials, examples, or similar work you admire</li>
+                                        </ul>
+                                    </td>
+                                </tr>
+                            </table>
+                            
+                            <!-- CTA Section -->
+                            <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%" style="background-color: #2a2a2a; margin: 40px 0; border: 1px solid #333333;" bgcolor="#2a2a2a">
+                                <tr>
+                                    <td style="padding: 30px; background-color: #2a2a2a; text-align: center;" bgcolor="#2a2a2a">
+                                        <h2 style="font-family: Arial, sans-serif; font-weight: bold; font-size: 18px; color: #F0C6EA; margin: 0 0 20px 0;">Ready to explore the possibilities?</h2>
+                                        <p style="color: #e0e0e0; margin: 0 0 25px 0;">
+                                            Once we review your project details, we'll schedule a personalized conference call to dive deeper into your vision and discuss how we can bring it to life.
+                                        </p>
+                                        
+                                        <!-- VML Button for Outlook -->
+                                        <!--[if mso]>
+                                        <v:roundrect xmlns:v="urn:schemas-microsoft-com:vml" xmlns:w="urn:schemas-microsoft-com:office:word" href="mailto:voxcentra@gmail.com?subject=Re:Project-{{CLIENT_FULL_NAME}}" style="height:50px;v-text-anchor:middle;width:250px;" arcsize="50%" stroke="f" fillcolor="#F0C6EA">
+                                        <w:anchorlock/>
+                                        <center style="color:#0A0A0A;font-family:Arial,sans-serif;font-size:16px;font-weight:bold;">Reply with Project Details</center>
+                                        </v:roundrect>
+                                        <![endif]-->
+                                        
+                                        <!--[if !mso]><!-->
+                                        <a href="mailto:voxcentra@gmail.com?subject=Re:Project-{{CLIENT_FULL_NAME}}" style="display: inline-block; padding: 15px 30px; background-color: #F0C6EA; color: #0A0A0A; text-decoration: none; font-family: Arial, sans-serif; font-weight: bold; font-size: 16px; border-radius: 25px; border: 2px solid #F0C6EA;">Reply with Project Details</a>
+                                        <!--<![endif]-->
+                                        
+                                    </td>
+                                </tr>
+                            </table>
+                            
+                        </td>
+                    </tr>
+                    
+                    <!-- Footer -->
+                    <tr>
+                        <td style="background-color: #0A0A0A; padding: 30px; text-align: center; border-top: 2px solid #333333;" bgcolor="#0A0A0A" class="footer-section">
+                            <img src="cid:footer_logo" alt="Voxcentra" style="max-width: 100px; height: auto; margin: 0 auto 20px auto; display: block;">
+                            <div style="margin: 20px 0;">
+                                <a href="https://voxcentra.com/" style="display: inline-block; margin: 0 15px; color: #F0C6EA; text-decoration: none; font-weight: bold;">Website</a>
+                                <a href="https://www.linkedin.com/company/voxcentra" style="display: inline-block; margin: 0 15px; color: #F0C6EA; text-decoration: none; font-weight: bold;">LinkedIn</a>
+                                <a href="https://www.instagram.com/voxcentra/" style="display: inline-block; margin: 0 15px; color: #F0C6EA; text-decoration: none; font-weight: bold;">Instagram</a>
+                                <a href="https://x.com/voxcentra" style="display: inline-block; margin: 0 15px; color: #F0C6EA; text-decoration: none; font-weight: bold;">X</a>
+                            </div>
+                            <div style="font-size: 14px; line-height: 1.8; color: #e0e0e0;">
+                                <strong style="color: #F0C6EA;">AI Filmmaking & Visual Storytelling</strong><br>
+                                Email: voxcentra@gmail.com<br>
+                                <em>Build your world with us.</em>
+                            </div>
+                            <div style="font-size: 12px; color: #999999; margin-top: 20px; border-top: 1px solid #333333; padding-top: 15px;">
+                                This email was sent because you contacted us through our website. If you received this in error, please disregard it.
+                            </div>
+                        </td>
+                    </tr>
+                    
+                </table>
+                
+                <!--[if mso | IE]>
+                </td>
+                </tr>
+                </table>
+                <![endif]-->
+                
+            </td>
+        </tr>
+    </table>
+    
+    <!--[if mso | IE]>
+    </td>
+    </tr>
+    </table>
+    <![endif]-->
+    
+</body>
+</html>

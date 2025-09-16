@@ -1,0 +1,23 @@
+# VoxCentra Email Sender Requirements
+# Install with: pip install -r requirements.txt
+
+# Required packages:
+python-dotenv>=1.0.0       # For loading .env file variables
+
+# Core Python packages (usually included with Python)
+# email - Built-in email handling
+# smtplib - Built-in SMTP client
+# logging - Built-in logging
+# pathlib - Built-in path handling
+# os - Built-in operating system interface
+# sys - Built-in system interface
+# typing - Built-in type hints (Python 3.5+)
+
+# Optional packages for enhanced functionality:
+# jinja2>=3.0.0          # For advanced HTML templating
+# colorlog>=6.6.0        # For colored console logging
+
+# Development packages (optional):
+# pytest>=7.0.0          # For unit testing
+# black>=22.0.0          # For code formatting
+# flake8>=4.0.0          # For code linting

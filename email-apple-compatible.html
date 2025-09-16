@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Voxcentra - Build Your World With Us</title>
+    
+    <style>
+        /* Apple Mail Compatible Styles */
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif !important;
+            line-height: 1.6 !important;
+            color: #ffffff !important;
+            margin: 0 !important;
+            padding: 20px !important;
+            background-color: #0A0A0A !important;
+        }
+        
+        /* Outlook Dark Mode Prevention */
+        [data-ogsc] body {
+            background-color: #0A0A0A !important;
+        }
+        
+        [data-ogsc] .email-container {
+            background-color: #1a1a1a !important;
+        }
+        
+        /* Force dark background for Outlook */
+        .email-container {
+            background-color: #1a1a1a !important;
+            border-radius: 10px !important;
+            padding: 0 !important;
+            max-width: 600px !important;
+            margin: 0 auto !important;
+            border: 1px solid #333333 !important;
+            mso-line-height-rule: exactly !important;
+        }
+        
+        /* Outlook-specific background enforcement */
+        table {
+            background-color: #1a1a1a !important;
+        }
+        
+        .header {
+            background-color: #0A0A0A !important;
+            text-align: center !important;
+            padding: 30px 20px !important;
+            border-bottom: 2px solid #333333 !important;
+        }
+        
+        .logo {
+            width: 90% !important;
+            max-width: 500px !important;
+            height: auto !important;
+            display: block !important;
+            margin: 0 auto !important;
+        }
+        
+        .content {
+            padding: 30px !important;
+            background-color: #1a1a1a !important;
+        }
+        
+        .greeting {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif !important;
+            font-weight: bold !important;
+            font-size: 24px !important;
+            color: #F0C6EA !important;
+            margin-bottom: 25px !important;
+            margin-top: 0 !important;
+        }
+        
+        .intro-text {
+            font-size: 16px !important;
+            margin-bottom: 25px !important;
+            margin-top: 25px !important;
+            color: #e0e0e0 !important;
+            line-height: 1.7 !important;
+        }
+        
+        .highlight-section {
+            padding: 0 !important;
+            margin: 30px 0 !important;
+            text-align: center !important;
+        }
+        
+        .ai-banner {
+            width: 100% !important;
+            height: auto !important;
+            display: block !important;
+            border-radius: 0 !important;
+        }
+        
+        .project-guide {
+            background-color: #2a2a2a !important;
+            padding: 30px !important;
+            border-radius: 10px !important;
+            margin: 30px 0 !important;
+            border: 1px solid #444444 !important;
+        }
+        
+        .guide-title {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif !important;
+            font-weight: bold !important;
+            font-size: 18px !important;
+            color: #D1FFFA !important;
+            margin-bottom: 20px !important;
+            margin-top: 0 !important;
+        }
+        
+        .guide-list {
+            list-style: none !important;
+            padding: 0 !important;
+            margin: 0 !important;
+        }
+        
+        .guide-list li {
+            padding: 8px 0 !important;
+            color: #e0e0e0 !important;
+            border-bottom: 1px solid #333333 !important;
+        }
+        
+        .guide-list li:last-child {
+            border-bottom: none !important;
+        }
+        
+        .guide-list li strong {
+            color: #F0C6EA !important;
+        }
+        
+        .cta-section {
+            text-align: center !important;
+            margin: 40px 0 !important;
+            padding: 30px !important;
+            background-color: #2a2a2a !important;
+            border-radius: 10px !important;
+            border: 1px solid #333333 !important;
+        }
+        
+        .cta-text {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif !important;
+            font-weight: bold !important;
+            font-size: 18px !important;
+            color: #F0C6EA !important;
+            margin-bottom: 20px !important;
+            margin-top: 0 !important;
+        }
+        
+        .cta-button {
+            display: inline-block !important;
+            background-color: #F0C6EA !important;
+            color: #0A0A0A !important;
+            padding: 15px 30px !important;
+            text-decoration: none !important;
+            border-radius: 25px !important;
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif !important;
+            font-weight: bold !important;
+            font-size: 16px !important;
+            margin: 10px !important;
+            border: 2px solid #F0C6EA !important;
+        }
+        
+        .reply-instructions {
+            background-color: #2a2a2a !important;
+            padding: 25px !important;
+            border-radius: 10px !important;
+            margin: 30px 0 !important;
+            border: 2px solid #F0C6EA !important;
+        }
+        
+        .reply-title {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif !important;
+            font-weight: bold !important;
+            font-size: 20px !important;
+            color: #F0C6EA !important;
+            margin-bottom: 15px !important;
+            margin-top: 0 !important;
+            text-align: center !important;
+        }
+        
+        .reply-text {
+            color: #e0e0e0 !important;
+            text-align: center !important;
+            margin-bottom: 15px !important;
+        }
+        
+        .footer {
+            background-color: #0A0A0A !important;
+            color: white !important;
+            padding: 30px !important;
+            text-align: center !important;
+            border-top: 2px solid #333333 !important;
+            min-height: 250px !important;
+            overflow: visible !important;
+            font-size: 16px !important;
+        }
+        
+        .footer * {
+            display: block !important;
+            visibility: visible !important;
+            opacity: 1 !important;
+        }
+        
+        .footer-logo {
+            max-width: 100px !important;
+            height: auto !important;
+            margin: 0 auto 20px auto !important;
+            display: block !important;
+            visibility: visible !important;
+        }
+        
+        .social-links {
+            margin: 20px 0 !important;
+            display: block !important;
+            visibility: visible !important;
+            font-size: 16px !important;
+        }
+        
+        .social-links a {
+            display: inline-block !important;
+            margin: 0 15px !important;
+            color: #F0C6EA !important;
+            text-decoration: none !important;
+            font-weight: bold !important;
+            font-size: 16px !important;
+            visibility: visible !important;
+        }
+        
+        .footer-info {
+            font-size: 16px !important;
+            line-height: 1.8 !important;
+            color: #e0e0e0 !important;
+            display: block !important;
+            visibility: visible !important;
+            margin: 20px 0 !important;
+        }
+        
+        .footer-info strong {
+            color: #F0C6EA !important;
+        }
+        
+        .disclaimer {
+            font-size: 14px !important;
+            color: #999999 !important;
+            margin-top: 20px !important;
+            border-top: 1px solid #333333 !important;
+            padding-top: 15px !important;
+            display: block !important;
+            visibility: visible !important;
+        }
+        
+        /* Outlook-specific styles */
+        @media screen and (-webkit-min-device-pixel-ratio: 0) {
+            /* WebKit-based email clients */
+            body {
+                background-color: #0A0A0A !important;
+            }
+        }
+        
+        /* Mobile styles */
+        @media only screen and (max-width: 600px) {
+            body {
+                padding: 10px !important;
+                background-color: #0A0A0A !important;
+            }
+            
+            .content {
+                padding: 20px !important;
+            }
+            
+            .greeting {
+                font-size: 20px !important;
+            }
+            
+            .social-links a {
+                margin: 0 8px !important;
+                font-size: 14px !important;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!--[if mso]>
+    <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%" style="background-color: #0A0A0A;">
+    <tr>
+    <td style="background-color: #0A0A0A;">
+    <![endif]-->
+    
+    <div class="email-container" style="background-color: #1a1a1a !important;">
+        <!--[if mso]>
+        <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%" style="background-color: #1a1a1a;">
+        <tr>
+        <td style="background-color: #1a1a1a;">
+        <![endif]-->
+        
+        <div class="header" style="background-color: #0A0A0A !important;">
+            <img src="cid:logotype" alt="Voxcentra" class="logo">
+        </div>
+        
+        <div class="content" style="background-color: #1a1a1a !important;">
+            <h1 class="greeting">Hello {{CLIENT_NAME}}!</h1>
+            
+            <p style="font-size: 16px; color: #e0e0e0; line-height: 1.7; margin-bottom: 25px;">
+                Thank you for reaching out to Voxcentra! We're excited about the possibility of bringing your vision to life through our cutting-edge AI filmmaking and visual storytelling solutions.
+            </p>
+            
+            <div class="highlight-section">
+                <img src="cid:ai_banner" alt="Voxcentra AI Visual Storytelling" class="ai-banner" />
+            </div>
+            
+            {{SERVICE_INTEREST_SECTION}}
+            
+            <div class="reply-instructions" style="background-color: #2a2a2a !important;">
+                <h2 class="reply-title">Let's Build Your World Together</h2>
+                <p class="reply-text">
+                    Simply reply to this email with details about your project so we can better understand your vision and provide you with a tailored approach.
+                </p>
+            </div>
+            
+            <div class="project-guide" style="background-color: #2a2a2a !important;">
+                <h3 class="guide-title">Please include in your reply:</h3>
+                <ul class="guide-list">
+                    <li><strong>Project Description:</strong> A detailed overview of what you're looking to create</li>
+                    <li><strong>Visual Style:</strong> Photorealistic, stylized, animated, or specific aesthetic preferences</li>
+                    <li><strong>Scope & Duration:</strong> Estimated length and complexity of your project</li>
+                    <li><strong>Timeline:</strong> When you'd like to start and your ideal completion date</li>
+                    <li><strong>Budget Range:</strong> Your approximate budget or investment level</li>
+                    <li><strong>Inspiration:</strong> Any reference materials, examples, or similar work you admire</li>
+                </ul>
+            </div>
+            
+            <div class="cta-section" style="background-color: #2a2a2a !important;">
+                <h2 class="cta-text">Ready to explore the possibilities?</h2>
+                <p style="color: #e0e0e0; margin-bottom: 25px;">
+                    Once we review your project details, we'll schedule a personalized conference call to dive deeper into your vision and discuss how we can bring it to life.
+                </p>
+                <a href="mailto:voxcentra@gmail.com?subject=Re:Project-{{CLIENT_FULL_NAME}}" class="cta-button">Reply with Project Details</a>
+            </div>
+        </div>
+        
+        <div class="footer" style="background-color: #0A0A0A !important;">
+            <img src="cid:footer_logo" alt="Voxcentra" class="footer-logo">
+            <div class="social-links">
+                <a href="https://voxcentra.com/">Website</a>
+                <a href="https://www.linkedin.com/company/voxcentra">LinkedIn</a>
+                <a href="https://www.instagram.com/voxcentra/">Instagram</a>
+                <a href="https://x.com/voxcentra">X</a>
+            </div>
+            <div class="footer-info">
+                <strong>AI Filmmaking & Visual Storytelling</strong><br>
+                Email: voxcentra@gmail.com<br>
+                <em>Build your world with us.</em>
+            </div>
+            <div class="disclaimer">
+                This email was sent because you contacted us through our website. If you received this in error, please disregard it.
+            </div>
+        </div>
+        
+        <!--[if mso]>
+        </td>
+        </tr>
+        </table>
+        <![endif]-->
+    </div>
+    
+    <!--[if mso]>
+    </td>
+    </tr>
+    </table>
+    <![endif]-->
+</body>
+</html>
